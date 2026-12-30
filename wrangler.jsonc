@@ -1,4 +1,3 @@
-
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "lead-rescue-agency",
@@ -7,3 +6,4 @@
     "directory": "./public"
   }
 }
+
