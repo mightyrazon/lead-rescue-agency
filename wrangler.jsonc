@@ -1,9 +1,12 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "lead-rescue-agency",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-30",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
   }
 }
-
