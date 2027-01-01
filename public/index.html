@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,78 +6,1157 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Lead Rescue Automation Agency helps independent web-design and digital marketing agencies capture, qualify, follow up with, and manage enquiries.">
   <meta name="theme-color" content="#0b1630">
+
   <title>Lead Rescue Automation Agency | Turn More Enquiries Into Opportunities</title>
+
   <style>
-    :root{--navy:#0b1630;--navy2:#10264a;--blue:#3978f6;--cyan:#78dce9;--ink:#17233b;--muted:#64718a;--pale:#f3f7fc;--line:#e2e9f3;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}
-    .topbar{position:sticky;top:0;z-index:10;background:rgba(11,22,48,.96);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff1a}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:white;font-weight:800;line-height:1.1;letter-spacing:-.03em}.mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:white}.links{display:flex;align-items:center;gap:24px;color:#d7e1f4;font-size:13px;font-weight:650}.links a:hover{color:var(--cyan)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 20px;font-weight:750;font-size:14px}.primary{background:var(--blue);color:white;box-shadow:0 10px 24px #3978f63b}.secondary{border:1px solid #ffffff55;color:white}.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:9px;padding:7px 11px;font-size:20px}
-    .hero{color:white;padding:92px 0;background:radial-gradient(circle at 82% 25%,#3978f64d,transparent 30%),linear-gradient(135deg,#09142c,#10264a 65%,#0b1b38)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}.eyebrow,.kicker{font-size:11px;font-weight:850;letter-spacing:.15em;text-transform:uppercase;color:#78dce9}.eyebrow:before{content:"";display:inline-block;width:22px;height:2px;background:var(--cyan);vertical-align:middle;margin-right:9px}h1{font-size:clamp(42px,5.5vw,68px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--cyan)}.hero-copy{font-size:18px;color:#c4d0e4;max-width:610px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.note{color:#a9b8d0;font-size:12px;margin-top:18px}
-    .mock{background:#ffffff12;border:1px solid #ffffff2c;border-radius:23px;padding:19px;box-shadow:0 25px 70px #0004}.mock-head{display:flex;justify-content:space-between;color:#eaf2ff;font-size:12px;margin-bottom:16px}.mock-card{background:white;color:var(--ink);border-radius:14px;padding:17px;margin-bottom:11px}.muted{color:var(--muted);font-size:11px}.big{font-size:26px;font-weight:850;letter-spacing:-.04em}.flow{display:grid;gap:8px}.flow div{background:#f1f5fb;border-radius:11px;padding:10px 12px;color:#1a2b48;font-size:12px;font-weight:700}.flow b{color:#17a777;float:right}.strip{background:#f7f9fd;border-bottom:1px solid var(--line);padding:20px 0}.strip .container{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;color:#52617a;font-size:12px;font-weight:700}.strip b{color:var(--blue);margin-right:7px}
-    section{padding:82px 0}.head{max-width:700px;text-align:center;margin:0 auto 40px}.kicker{color:var(--blue)}h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.045em;color:var(--navy);margin:12px 0}.head p,.card p,.step p{color:var(--muted)}.head p{margin:0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{border:1px solid var(--line);border-radius:17px;padding:24px;background:white}.ico{width:40px;height:40px;display:grid;place-items:center;background:#edf3ff;color:var(--blue);border-radius:12px;font-size:19px;margin-bottom:14px}.card h3{font-size:17px;color:var(--navy);margin:0 0 7px}.card p{font-size:13px;margin:0}.services{background:var(--pale)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:white;border:1px solid var(--line);border-radius:17px;padding:23px}.num{font-size:11px;font-weight:850;color:#8caee9;letter-spacing:.1em}.service h3{font-size:17px;color:var(--navy);margin:12px 0 7px}.service p{font-size:13px;color:var(--muted);margin:0}.feature{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:25px;background:linear-gradient(120deg,#10264a,#17417c);color:white;border-radius:18px;padding:28px}.feature h3{margin:0 0 5px;font-size:21px}.feature p{color:#c3d2e8;max-width:680px;margin:0;font-size:13px}.feature .btn{background:white;color:var(--navy);white-space:nowrap}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:2px solid #dbe6f6;padding:18px 14px}.step strong{color:var(--blue);font-size:12px}.step h3{color:var(--navy);font-size:16px;margin:16px 0 6px}.step p{font-size:13px;margin:0}
-    .dark{background:var(--navy);color:white}.dark h2{color:white}.dark .head p{color:#bdcbe0}.benefits{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.benefit-list{display:grid;gap:12px}.benefit{border:1px solid #ffffff22;background:#ffffff09;border-radius:14px;padding:15px;display:flex;gap:12px}.check{color:var(--cyan);font-weight:900}.benefit strong{font-size:13px}.benefit p{font-size:12px;color:#adbed6;margin:3px 0 0}
-    .faq{max-width:820px;margin:auto;display:grid;gap:10px}details{border:1px solid var(--line);border-radius:13px;padding:17px 19px}summary{cursor:pointer;font-weight:750;color:var(--navy);font-size:14px}details p{color:var(--muted);font-size:13px;margin:10px 0 0}.cta{background:linear-gradient(135deg,#eaf2ff,#f2fbfd)}.panel{background:white;border:1px solid #e1eaf7;border-radius:22px;padding:42px;text-align:center;box-shadow:0 16px 45px #0b16301a}.panel h2{max-width:680px;margin:12px auto}.panel p{max-width:620px;color:var(--muted);margin:0 auto 22px}.small{font-size:11px!important;margin-top:13px!important;margin-bottom:0!important}
-    footer{background:#071126;color:#c1cce0;padding:30px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.foot strong{color:white}.foot small{color:#91a0ba}.footnav{display:flex;gap:17px;font-size:12px}
-    @media(max-width:850px){.hero-grid,.benefits{grid-template-columns:1fr;gap:40px}.mock{max-width:570px;width:100%;margin:auto}.steps{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:650px){.container{width:calc(100% - 30px)}.menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 20px 23px;flex-direction:column;align-items:stretch}.links.open{display:flex}.hero{padding:65px 0}.hero-copy{font-size:16px}section{padding:65px 0}.grid3,.service-grid,.steps{grid-template-columns:1fr}.feature{grid-column:auto;display:block}.feature .btn{margin-top:18px}.panel{padding:30px 20px}.foot{align-items:flex-start;flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    :root {
+      --navy:#0b1630;
+      --navy2:#10264a;
+      --blue:#3978f6;
+      --cyan:#78dce9;
+      --ink:#17233b;
+      --muted:#64718a;
+      --pale:#f3f7fc;
+      --line:#e2e9f3;
+      --white:#fff;
+    }
+
+    * { box-sizing:border-box; }
+
+    html { scroll-behavior:smooth; }
+
+    body {
+      margin:0;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+      color:var(--ink);
+      line-height:1.6;
+    }
+
+    a { color:inherit;text-decoration:none; }
+
+    .container {
+      width:min(1160px,calc(100% - 40px));
+      margin:auto;
+    }
+
+    .topbar {
+      position:sticky;
+      top:0;
+      z-index:10;
+      background:rgba(11,22,48,.96);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid #ffffff1a;
+    }
+
+    .nav {
+      min-height:72px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:white;
+      font-weight:800;
+      line-height:1.1;
+      letter-spacing:-.03em;
+    }
+
+    .mark {
+      width:38px;
+      height:38px;
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:white;
+    }
+
+    .links {
+      display:flex;
+      align-items:center;
+      gap:24px;
+      color:#d7e1f4;
+      font-size:13px;
+      font-weight:650;
+    }
+
+    .links a:hover { color:var(--cyan); }
+
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      border-radius:999px;
+      padding:13px 20px;
+      font-weight:750;
+      font-size:14px;
+      cursor:pointer;
+    }
+
+    .primary {
+      background:var(--blue);
+      color:white;
+      box-shadow:0 10px 24px #3978f63b;
+      border:0;
+    }
+
+    .primary:disabled {
+      opacity:.6;
+      cursor:not-allowed;
+    }
+
+    .secondary {
+      border:1px solid #ffffff55;
+      color:white;
+    }
+
+    .menu {
+      display:none;
+      background:transparent;
+      border:1px solid #ffffff55;
+      color:white;
+      border-radius:9px;
+      padding:7px 11px;
+      font-size:20px;
+    }
+
+    .hero {
+      color:white;
+      padding:92px 0;
+      background:
+        radial-gradient(circle at 82% 25%,#3978f64d,transparent 30%),
+        linear-gradient(135deg,#09142c,#10264a 65%,#0b1b38);
+    }
+
+    .hero-grid {
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      gap:60px;
+      align-items:center;
+    }
+
+    .eyebrow,.kicker {
+      font-size:11px;
+      font-weight:850;
+      letter-spacing:.15em;
+      text-transform:uppercase;
+      color:#78dce9;
+    }
+
+    .eyebrow:before {
+      content:"";
+      display:inline-block;
+      width:22px;
+      height:2px;
+      background:var(--cyan);
+      vertical-align:middle;
+      margin-right:9px;
+    }
+
+    h1 {
+      font-size:clamp(42px,5.5vw,68px);
+      line-height:1.04;
+      letter-spacing:-.055em;
+      margin:20px 0;
+    }
+
+    .hero h1 span { color:var(--cyan); }
+
+    .hero-copy {
+      font-size:18px;
+      color:#c4d0e4;
+      max-width:610px;
+      margin:0 0 28px;
+    }
+
+    .actions {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .note {
+      color:#a9b8d0;
+      font-size:12px;
+      margin-top:18px;
+    }
+
+    .mock {
+      background:#ffffff12;
+      border:1px solid #ffffff2c;
+      border-radius:23px;
+      padding:19px;
+      box-shadow:0 25px 70px #0004;
+    }
+
+    .mock-head {
+      display:flex;
+      justify-content:space-between;
+      color:#eaf2ff;
+      font-size:12px;
+      margin-bottom:16px;
+    }
+
+    .mock-card {
+      background:white;
+      color:var(--ink);
+      border-radius:14px;
+      padding:17px;
+      margin-bottom:11px;
+    }
+
+    .muted {
+      color:var(--muted);
+      font-size:11px;
+    }
+
+    .big {
+      font-size:26px;
+      font-weight:850;
+      letter-spacing:-.04em;
+    }
+
+    .flow { display:grid;gap:8px; }
+
+    .flow div {
+      background:#f1f5fb;
+      border-radius:11px;
+      padding:10px 12px;
+      color:#1a2b48;
+      font-size:12px;
+      font-weight:700;
+    }
+
+    .flow b {
+      color:#17a777;
+      float:right;
+    }
+
+    .strip {
+      background:#f7f9fd;
+      border-bottom:1px solid var(--line);
+      padding:20px 0;
+    }
+
+    .strip .container {
+      display:flex;
+      justify-content:center;
+      gap:28px;
+      flex-wrap:wrap;
+      color:#52617a;
+      font-size:12px;
+      font-weight:700;
+    }
+
+    .strip b {
+      color:var(--blue);
+      margin-right:7px;
+    }
+
+    section { padding:82px 0; }
+
+    .head {
+      max-width:700px;
+      text-align:center;
+      margin:0 auto 40px;
+    }
+
+    .kicker { color:var(--blue); }
+
+    h2 {
+      font-size:clamp(30px,4vw,43px);
+      line-height:1.12;
+      letter-spacing:-.045em;
+      color:var(--navy);
+      margin:12px 0;
+    }
+
+    .head p,.card p,.step p { color:var(--muted); }
+
+    .head p { margin:0; }
+
+    .grid3 {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:17px;
+    }
+
+    .card {
+      border:1px solid var(--line);
+      border-radius:17px;
+      padding:24px;
+      background:white;
+    }
+
+    .ico {
+      width:40px;
+      height:40px;
+      display:grid;
+      place-items:center;
+      background:#edf3ff;
+      color:var(--blue);
+      border-radius:12px;
+      font-size:19px;
+      margin-bottom:14px;
+    }
+
+    .card h3 {
+      font-size:17px;
+      color:var(--navy);
+      margin:0 0 7px;
+    }
+
+    .card p {
+      font-size:13px;
+      margin:0;
+    }
+
+    .services { background:var(--pale); }
+
+    .service-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .service {
+      background:white;
+      border:1px solid var(--line);
+      border-radius:17px;
+      padding:23px;
+    }
+
+    .num {
+      font-size:11px;
+      font-weight:850;
+      color:#8caee9;
+      letter-spacing:.1em;
+    }
+
+    .service h3 {
+      font-size:17px;
+      color:var(--navy);
+      margin:12px 0 7px;
+    }
+
+    .service p {
+      font-size:13px;
+      color:var(--muted);
+      margin:0;
+    }
+
+    .feature {
+      grid-column:1/-1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:25px;
+      background:linear-gradient(120deg,#10264a,#17417c);
+      color:white;
+      border-radius:18px;
+      padding:28px;
+    }
+
+    .feature h3 {
+      margin:0 0 5px;
+      font-size:21px;
+    }
+
+    .feature p {
+      color:#c3d2e8;
+      max-width:680px;
+      margin:0;
+      font-size:13px;
+    }
+
+    .feature .btn {
+      background:white;
+      color:var(--navy);
+      white-space:nowrap;
+    }
+
+    .steps {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .step {
+      border-top:2px solid #dbe6f6;
+      padding:18px 14px;
+    }
+
+    .step strong {
+      color:var(--blue);
+      font-size:12px;
+    }
+
+    .step h3 {
+      color:var(--navy);
+      font-size:16px;
+      margin:16px 0 6px;
+    }
+
+    .step p {
+      font-size:13px;
+      margin:0;
+    }
+
+    .dark {
+      background:var(--navy);
+      color:white;
+    }
+
+    .dark h2 { color:white; }
+
+    .dark .head p { color:#bdcbe0; }
+
+    .benefits {
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:60px;
+      align-items:center;
+    }
+
+    .benefit-list {
+      display:grid;
+      gap:12px;
+    }
+
+    .benefit {
+      border:1px solid #ffffff22;
+      background:#ffffff09;
+      border-radius:14px;
+      padding:15px;
+      display:flex;
+      gap:12px;
+    }
+
+    .check {
+      color:var(--cyan);
+      font-weight:900;
+    }
+
+    .benefit strong { font-size:13px; }
+
+    .benefit p {
+      font-size:12px;
+      color:#adbed6;
+      margin:3px 0 0;
+    }
+
+    .faq {
+      max-width:820px;
+      margin:auto;
+      display:grid;
+      gap:10px;
+    }
+
+    details {
+      border:1px solid var(--line);
+      border-radius:13px;
+      padding:17px 19px;
+    }
+
+    summary {
+      cursor:pointer;
+      font-weight:750;
+      color:var(--navy);
+      font-size:14px;
+    }
+
+    details p {
+      color:var(--muted);
+      font-size:13px;
+      margin:10px 0 0;
+    }
+
+    .cta {
+      background:linear-gradient(135deg,#eaf2ff,#f2fbfd);
+    }
+
+    .panel {
+      background:white;
+      border:1px solid #e1eaf7;
+      border-radius:22px;
+      padding:42px;
+      text-align:center;
+      box-shadow:0 16px 45px #0b16301a;
+    }
+
+    .panel h2 {
+      max-width:680px;
+      margin:12px auto;
+    }
+
+    .panel > p {
+      max-width:620px;
+      color:var(--muted);
+      margin:0 auto 22px;
+    }
+
+    .small {
+      font-size:11px!important;
+      margin-top:13px!important;
+      margin-bottom:0!important;
+    }
+
+    /* Enquiry form */
+
+    .enquiry-form {
+      max-width:650px;
+      margin:28px auto 0;
+      text-align:left;
+      display:grid;
+      gap:15px;
+    }
+
+    .enquiry-form label {
+      display:grid;
+      gap:6px;
+      font-size:13px;
+      font-weight:700;
+      color:var(--navy);
+    }
+
+    .enquiry-form input,
+    .enquiry-form select,
+    .enquiry-form textarea {
+      width:100%;
+      padding:12px;
+      border:1px solid var(--line);
+      border-radius:9px;
+      font:inherit;
+      color:var(--ink);
+      background:white;
+    }
+
+    .enquiry-form textarea {
+      min-height:120px;
+      resize:vertical;
+    }
+
+    .enquiry-form .consent {
+      display:flex;
+      align-items:flex-start;
+      gap:9px;
+      font-weight:500;
+    }
+
+    .enquiry-form .consent input {
+      width:auto;
+      margin-top:5px;
+    }
+
+    .form-status {
+      font-size:13px;
+      font-weight:650;
+      text-align:center;
+      min-height:20px;
+    }
+
+    .hp-field {
+      position:absolute;
+      left:-10000px;
+    }
+
+    footer {
+      background:#071126;
+      color:#c1cce0;
+      padding:30px 0;
+    }
+
+    .foot {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .foot strong { color:white; }
+
+    .foot small { color:#91a0ba; }
+
+    .footnav {
+      display:flex;
+      gap:17px;
+      font-size:12px;
+    }
+
+    @media(max-width:850px) {
+      .hero-grid,.benefits {
+        grid-template-columns:1fr;
+        gap:40px;
+      }
+
+      .mock {
+        max-width:570px;
+        width:100%;
+        margin:auto;
+      }
+
+      .steps { grid-template-columns:repeat(2,1fr); }
+    }
+
+    @media(max-width:650px) {
+      .container { width:calc(100% - 30px); }
+
+      .menu { display:block; }
+
+      .links {
+        display:none;
+        position:absolute;
+        top:72px;
+        left:0;
+        right:0;
+        background:var(--navy);
+        padding:18px 20px 23px;
+        flex-direction:column;
+        align-items:stretch;
+      }
+
+      .links.open { display:flex; }
+
+      .hero { padding:65px 0; }
+
+      .hero-copy { font-size:16px; }
+
+      section { padding:65px 0; }
+
+      .grid3,.service-grid,.steps {
+        grid-template-columns:1fr;
+      }
+
+      .feature {
+        grid-column:auto;
+        display:block;
+      }
+
+      .feature .btn { margin-top:18px; }
+
+      .panel { padding:30px 20px; }
+
+      .foot {
+        align-items:flex-start;
+        flex-direction:column;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+    }
   </style>
 </head>
+
 <body>
-<header class="topbar"><div class="container nav">
-  <a class="brand" href="#home"><span class="mark">LR</span><span>Lead Rescue<br>Automation Agency</span></a>
-  <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <nav class="links" aria-label="Main navigation"><a href="#services">Services</a><a href="#process">How it works</a><a href="#why">Why Lead Rescue</a><a href="#faq">FAQs</a><a class="btn primary" href="#contact">Discuss your workflow ↗</a></nav>
-</div></header>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#home">
+      <span class="mark">LR</span>
+      <span>Lead Rescue<br>Automation Agency</span>
+    </a>
+
+    <button class="menu" aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#why">Why Lead Rescue</a>
+      <a href="#faq">FAQs</a>
+      <a class="btn primary" href="#contact">Discuss your workflow ↗</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="container hero-grid"><div>
-  <div class="eyebrow">Lead management, made simpler</div>
-  <h1>Turn more enquiries into <span>real opportunities.</span></h1>
-  <p class="hero-copy">We help independent web-design and digital marketing agencies capture enquiries, respond promptly, follow up with permission, and keep every opportunity organised.</p>
-  <div class="actions"><a class="btn primary" href="#contact">Explore a lead rescue system →</a><a class="btn secondary" href="#services">Explore our services</a></div>
-  <p class="note">Practical automation designed around your existing business process.</p>
-</div><div class="mock" aria-label="Lead management workflow illustration">
-  <div class="mock-head"><strong>Lead Rescue workflow</strong><span style="color:#8df0c5">● WORKFLOW OVERVIEW</span></div>
-  <div class="mock-card"><div class="muted">A clearer enquiry process</div><div class="big">One connected flow</div><div class="muted">From first enquiry to organised next step</div></div>
-  <div class="flow"><div>↘ &nbsp; Enquiry captured <b>✓</b></div><div>◎ &nbsp; Details checked <b>✓</b></div><div>✉ &nbsp; Response prepared <b>✓</b></div><div>◷ &nbsp; Follow-up scheduled <b>✓</b></div><div>▦ &nbsp; Activity organised <b>✓</b></div></div>
-</div></div></section>
-<div class="strip"><div class="container"><span><b>✓</b>Faster enquiry handling</span><span><b>✓</b>Permission-based follow-ups</span><span><b>✓</b>Clearer lead visibility</span><span><b>✓</b>Human-reviewed appointments</span></div></div>
-<section><div class="container"><div class="head"><div class="kicker">The challenge</div><h2>Good opportunities can get lost in a busy inbox.</h2><p>When enquiries arrive across different channels, it becomes harder to respond consistently and remember what needs attention.</p></div>
-<div class="grid3"><article class="card"><div class="ico">⌛</div><h3>Slow first responses</h3><p>Potential clients may lose interest while a team is busy delivering existing projects.</p></article><article class="card"><div class="ico">↗</div><h3>Inconsistent follow-up</h3><p>Without a clear process, agreed next steps and permitted follow-ups can be overlooked.</p></article><article class="card"><div class="ico">▤</div><h3>Scattered information</h3><p>Enquiry details spread across inboxes and spreadsheets make it difficult to see the full picture.</p></article></div></div></section>
-<section class="services" id="services"><div class="container"><div class="head"><div class="kicker">What we do</div><h2>One connected system. The services you need.</h2><p>Start with a specific bottleneck or bring the steps together into a complete lead management workflow.</p></div>
-<div class="service-grid">
-<article class="service"><div class="num">01 / CAPTURE</div><h3>Lead Capture Automation</h3><p>Collect enquiry details in a consistent format so new opportunities have a clear starting point.</p></article>
-<article class="service"><div class="num">02 / QUALIFY</div><h3>Lead Qualification</h3><p>Check submitted details and organise enquiries by their needs, completeness and urgency.</p></article>
-<article class="service"><div class="num">03 / RESPOND</div><h3>Instant Email Responses</h3><p>Acknowledge incoming enquiries promptly and set clear expectations about the next step.</p></article>
-<article class="service"><div class="num">04 / FOLLOW UP</div><h3>Automated Follow-ups</h3><p>Schedule limited, relevant follow-up emails only where the contact has given permission, and stop when they reply or opt out.</p></article>
-<article class="service"><div class="num">05 / SCHEDULE</div><h3>Appointment Requests</h3><p>Collect preferred meeting details and route requests for availability review before confirming.</p></article>
-<article class="service"><div class="num">06 / ORGANISE</div><h3>Lead Management</h3><p>Keep enquiry and appointment information organised with useful status tracking and summaries.</p></article>
-<div class="feature"><div><h3>07 / THE COMPLETE LEAD RESCUE SYSTEM</h3><p>Connect capture, qualification, acknowledgement, consent-based follow-up, appointment requests and lead management into one coordinated process.</p></div><a class="btn" href="#contact">Discuss the complete system →</a></div>
-</div></div></section>
-<section id="process"><div class="container"><div class="head"><div class="kicker">How it works</div><h2>A straightforward process, built around your team.</h2><p>Automation should support your people, not make important decisions without them.</p></div>
-<div class="steps"><article class="step"><strong>01 / DISCOVER</strong><h3>Understand your process</h3><p>We map how enquiries arrive, who handles them and what should happen next.</p></article><article class="step"><strong>02 / DESIGN</strong><h3>Design the workflow</h3><p>We agree on the information, rules, permissions and hand-offs the system needs.</p></article><article class="step"><strong>03 / BUILD</strong><h3>Configure and test</h3><p>We build controlled automations and test expected outcomes before launch.</p></article><article class="step"><strong>04 / IMPROVE</strong><h3>Launch and improve</h3><p>We help monitor the workflow and refine it as your business process changes.</p></article></div></div></section>
-<section class="dark" id="why"><div class="container benefits"><div><div class="kicker">Built for growing agencies</div><h2>Spend less time chasing admin. Keep a clearer view of every enquiry.</h2><p style="color:#bdcbe0;font-size:14px">The right workflow helps your team stay consistent while keeping people involved where judgement, availability or a personal conversation matters.</p></div>
-<div class="benefit-list"><div class="benefit"><span class="check">✓</span><div><strong>Consistent enquiry handling</strong><p>Give each new enquiry a defined route instead of relying on memory.</p></div></div><div class="benefit"><span class="check">✓</span><div><strong>Respect for customer choices</strong><p>Keep marketing follow-ups permission-based and honour replies and opt-outs.</p></div></div><div class="benefit"><span class="check">✓</span><div><strong>Human oversight where it matters</strong><p>Review availability and confirm appointments rather than promising unverified bookings.</p></div></div><div class="benefit"><span class="check">✓</span><div><strong>Better operational visibility</strong><p>Use clear statuses and summaries to understand what needs attention.</p></div></div></div></div></section>
-<section id="faq"><div class="container"><div class="head"><div class="kicker">Questions</div><h2>Frequently asked questions</h2><p>A few useful details before discussing an automation project.</p></div><div class="faq">
-<details><summary>Who is this service designed for?</summary><p>Our initial focus is independent web-design and digital marketing agencies that want a more consistent way to capture and manage prospective-client enquiries.</p></details>
-<details><summary>Will automation replace conversations with prospects?</summary><p>No. Automation can acknowledge enquiries, organise information and support agreed follow-up steps. Your team remains in control of advice, proposals and important client conversations.</p></details>
-<details><summary>Are follow-up emails sent to everyone?</summary><p>No. Marketing follow-ups should only be sent when the person has explicitly agreed to receive them. Replies and opt-out requests should stop further follow-ups.</p></details>
-<details><summary>Are appointment requests automatically confirmed?</summary><p>Not by default. A request is reviewed against availability first. It should only be described as confirmed after the appropriate person verifies and confirms it.</p></details>
-<details><summary>Can the workflow fit our existing tools?</summary><p>That depends on the tools, access methods and requirements involved. We review your current process before proposing an integration.</p></details>
-</div></div></section>
-<section class="cta" id="contact"><div class="container"><div class="panel"><div class="kicker">Start a conversation</div><h2>Let's make your enquiry process easier to manage.</h2><p>Tell us where enquiries currently get stuck. We can explore a practical workflow that fits the way your agency operates.</p><a class="btn primary" href="mailto:razonbusiness56@gmail.com?subject=Lead%20Rescue%20Automation%20Enquiry">Email us about your workflow ↗</a><p class="small">Our online enquiry form is being prepared. For now, you can contact us by email.</p></div></div></section>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Lead management, made simpler</div>
+
+      <h1>Turn more enquiries into <span>real opportunities.</span></h1>
+
+      <p class="hero-copy">
+        We help independent web-design and digital marketing agencies capture enquiries, respond promptly, follow up with permission, and keep every opportunity organised.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="#contact">Explore a lead rescue system →</a>
+        <a class="btn secondary" href="#services">Explore our services</a>
+      </div>
+
+      <p class="note">
+        Practical automation designed around your existing business process.
+      </p>
+    </div>
+
+    <div class="mock" aria-label="Lead management workflow illustration">
+      <div class="mock-head">
+        <strong>Lead Rescue workflow</strong>
+        <span style="color:#8df0c5">● WORKFLOW OVERVIEW</span>
+      </div>
+
+      <div class="mock-card">
+        <div class="muted">A clearer enquiry process</div>
+        <div class="big">One connected flow</div>
+        <div class="muted">From first enquiry to organised next step</div>
+      </div>
+
+      <div class="flow">
+        <div>↘ &nbsp; Enquiry captured <b>✓</b></div>
+        <div>◎ &nbsp; Details checked <b>✓</b></div>
+        <div>✉ &nbsp; Response prepared <b>✓</b></div>
+        <div>◷ &nbsp; Follow-up scheduled <b>✓</b></div>
+        <div>▦ &nbsp; Activity organised <b>✓</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="container">
+    <span><b>✓</b>Faster enquiry handling</span>
+    <span><b>✓</b>Permission-based follow-ups</span>
+    <span><b>✓</b>Clearer lead visibility</span>
+    <span><b>✓</b>Human-reviewed appointments</span>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="head">
+      <div class="kicker">The challenge</div>
+      <h2>Good opportunities can get lost in a busy inbox.</h2>
+      <p>When enquiries arrive across different channels, it becomes harder to respond consistently and remember what needs attention.</p>
+    </div>
+
+    <div class="grid3">
+      <article class="card">
+        <div class="ico">⌛</div>
+        <h3>Slow first responses</h3>
+        <p>Potential clients may lose interest while a team is busy delivering existing projects.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico">↗</div>
+        <h3>Inconsistent follow-up</h3>
+        <p>Without a clear process, agreed next steps and permitted follow-ups can be overlooked.</p>
+      </article>
+
+      <article class="card">
+        <div class="ico">▤</div>
+        <h3>Scattered information</h3>
+        <p>Enquiry details spread across inboxes and spreadsheets make it difficult to see the full picture.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="head">
+      <div class="kicker">What we do</div>
+      <h2>One connected system. The services you need.</h2>
+      <p>Start with a specific bottleneck or bring the steps together into a complete lead management workflow.</p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service">
+        <div class="num">01 / CAPTURE</div>
+        <h3>Lead Capture Automation</h3>
+        <p>Collect enquiry details in a consistent format so new opportunities have a clear starting point.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">02 / QUALIFY</div>
+        <h3>Lead Qualification</h3>
+        <p>Check submitted details and organise enquiries by their needs, completeness and urgency.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">03 / RESPOND</div>
+        <h3>Instant Email Responses</h3>
+        <p>Acknowledge incoming enquiries promptly and set clear expectations about the next step.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">04 / FOLLOW UP</div>
+        <h3>Automated Follow-ups</h3>
+        <p>Schedule limited, relevant follow-up emails only where the contact has given permission, and stop when they reply or opt out.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">05 / SCHEDULE</div>
+        <h3>Appointment Requests</h3>
+        <p>Collect preferred meeting details and route requests for availability review before confirming.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">06 / ORGANISE</div>
+        <h3>Lead Management</h3>
+        <p>Keep enquiry and appointment information organised with useful status tracking and summaries.</p>
+      </article>
+
+      <div class="feature">
+        <div>
+          <h3>07 / THE COMPLETE LEAD RESCUE SYSTEM</h3>
+          <p>Connect capture, qualification, acknowledgement, consent-based follow-up, appointment requests and lead management into one coordinated process.</p>
+        </div>
+        <a class="btn" href="#contact">Discuss the complete system →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <div class="head">
+      <div class="kicker">How it works</div>
+      <h2>A straightforward process, built around your team.</h2>
+      <p>Automation should support your people, not make important decisions without them.</p>
+    </div>
+
+    <div class="steps">
+      <article class="step">
+        <strong>01 / DISCOVER</strong>
+        <h3>Understand your process</h3>
+        <p>We map how enquiries arrive, who handles them and what should happen next.</p>
+      </article>
+
+      <article class="step">
+        <strong>02 / DESIGN</strong>
+        <h3>Design the workflow</h3>
+        <p>We agree on the information, rules, permissions and hand-offs the system needs.</p>
+      </article>
+
+      <article class="step">
+        <strong>03 / BUILD</strong>
+        <h3>Configure and test</h3>
+        <p>We build controlled automations and test expected outcomes before launch.</p>
+      </article>
+
+      <article class="step">
+        <strong>04 / IMPROVE</strong>
+        <h3>Launch and improve</h3>
+        <p>We help monitor the workflow and refine it as your business process changes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="why">
+  <div class="container benefits">
+    <div>
+      <div class="kicker">Built for growing agencies</div>
+      <h2>Spend less time chasing admin. Keep a clearer view of every enquiry.</h2>
+      <p style="color:#bdcbe0;font-size:14px">
+        The right workflow helps your team stay consistent while keeping people involved where judgement, availability or a personal conversation matters.
+      </p>
+    </div>
+
+    <div class="benefit-list">
+      <div class="benefit">
+        <span class="check">✓</span>
+        <div>
+          <strong>Consistent enquiry handling</strong>
+          <p>Give each new enquiry a defined route instead of relying on memory.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <span class="check">✓</span>
+        <div>
+          <strong>Respect for customer choices</strong>
+          <p>Keep marketing follow-ups permission-based and honour replies and opt-outs.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <span class="check">✓</span>
+        <div>
+          <strong>Human oversight where it matters</strong>
+          <p>Review availability and confirm appointments rather than promising unverified bookings.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <span class="check">✓</span>
+        <div>
+          <strong>Better operational visibility</strong>
+          <p>Use clear statuses and summaries to understand what needs attention.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="head">
+      <div class="kicker">Questions</div>
+      <h2>Frequently asked questions</h2>
+      <p>A few useful details before discussing an automation project.</p>
+    </div>
+
+    <div class="faq">
+
+      <details>
+        <summary>Who is this service designed for?</summary>
+        <p>Our initial focus is independent web-design and digital marketing agencies that want a more consistent way to capture and manage prospective-client enquiries.</p>
+      </details>
+
+      <details>
+        <summary>Will automation replace conversations with prospects?</summary>
+        <p>No. Automation can acknowledge enquiries, organise information and support agreed follow-up steps. Your team remains in control of advice, proposals and important client conversations.</p>
+      </details>
+
+      <details>
+        <summary>Are follow-up emails sent to everyone?</summary>
+        <p>No. Marketing follow-ups should only be sent when the person has explicitly agreed to receive them. Replies and opt-out requests should stop further follow-ups.</p>
+      </details>
+
+      <details>
+        <summary>Are appointment requests automatically confirmed?</summary>
+        <p>Not by default. A request is reviewed against availability first. It should only be described as confirmed after the appropriate person verifies and confirms it.</p>
+      </details>
+
+      <details>
+        <summary>Can the workflow fit our existing tools?</summary>
+        <p>That depends on the tools, access methods and requirements involved. We review your current process before proposing an integration.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container">
+    <div class="panel">
+
+      <div class="kicker">Start a conversation</div>
+
+      <h2>Let's make your enquiry process easier to manage.</h2>
+
+      <p>Tell us where enquiries currently get stuck. We can explore a practical workflow that fits the way your agency operates.</p>
+
+      <form class="enquiry-form" id="leadForm">
+
+        <label>
+          Your name *
+          <input
+            type="text"
+            name="name"
+            maxlength="100"
+            required
+            autocomplete="name">
+        </label>
+
+        <label>
+          Your email *
+          <input
+            type="email"
+            name="email"
+            maxlength="254"
+            required
+            autocomplete="email">
+        </label>
+
+        <label>
+          Business name *
+          <input
+            type="text"
+            name="businessName"
+            maxlength="150"
+            required>
+        </label>
+
+        <label>
+          What service are you interested in? *
+          <select name="serviceInterested" required>
+            <option value="">Select a service</option>
+            <option value="Lead Capture Automation">Lead Capture Automation</option>
+            <option value="Lead Qualification">Lead Qualification</option>
+            <option value="Instant Email Responses">Instant Email Responses</option>
+            <option value="Automated Follow-ups">Automated Follow-ups</option>
+            <option value="Appointment Requests">Appointment Requests</option>
+            <option value="Lead Management">Lead Management</option>
+            <option value="Complete Lead Rescue System">Complete Lead Rescue System</option>
+          </select>
+        </label>
+
+        <label>
+          Tell us about your enquiry *
+          <textarea
+            name="message"
+            maxlength="3000"
+            required></textarea>
+        </label>
+
+        <label class="consent">
+          <input
+            type="checkbox"
+            name="followUpConsent"
+            value="true">
+          <span>I agree to receive relevant follow-up emails about this enquiry. This is optional.</span>
+        </label>
+
+        <!-- Honeypot field for basic bot detection -->
+        <div class="hp-field" aria-hidden="true">
+          <label>
+            Leave this field empty
+            <input
+              type="text"
+              name="website"
+              tabindex="-1"
+              autocomplete="off">
+          </label>
+        </div>
+
+        <button class="btn primary" type="submit" id="submitLead">
+          Send enquiry →
+        </button>
+
+        <p
+          class="form-status"
+          id="formStatus"
+          role="status"
+          aria-live="polite"></p>
+
+      </form>
+
+      <p class="small">
+        Your information will be used to process your enquiry.
+        Marketing follow-ups are optional and require your agreement.
+        See our <a href="/privacy.html">Privacy Policy</a>.
+      </p>
+
+      <p class="small">
+        Prefer email? Contact razonbusiness56@gmail.com.
+      </p>
+
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><div class="container foot"><div><strong>Lead Rescue Automation Agency</strong><br><small>Practical automation for clearer lead management.</small></div><div class="footnav"><a href="#services">Services</a><a href="#process">How it works</a><a href="#faq">FAQs</a><a href="/privacy.html">Privacy Policy</a>
+
+<footer>
+  <div class="container foot">
+
+    <div>
+      <strong>Lead Rescue Automation Agency</strong><br>
+      <small>Practical automation for clearer lead management.</small>
+    </div>
+
+    <div class="footnav">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#faq">FAQs</a>
+      <a href="/privacy.html">Privacy Policy</a>
+    </div>
+
+    <small>
+      © <span id="year"></span> Lead Rescue Automation Agency.
+    </small>
+
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
   const menu = document.querySelector('.menu');
   const links = document.querySelector('.links');
+
   menu.addEventListener('click', () => {
     const open = links.classList.toggle('open');
     menu.setAttribute('aria-expanded', String(open));
   });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    links.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
-  }));
-  document.getElementById('year').textContent = new Date().getFullYear();
+
+  links.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      links.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Automatic copyright year
+  document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+  // Website enquiry form
+  const form = document.getElementById('leadForm');
+  const status = document.getElementById('formStatus');
+  const submit = document.getElementById('submitLead');
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    if (!form.reportValidity()) {
+      return;
+    }
+
+    submit.disabled = true;
+    status.textContent = 'Sending your enquiry...';
+
+    const data = Object.fromEntries(
+      new FormData(form).entries()
+    );
+
+    data.followUpConsent =
+      form.elements.followUpConsent.checked;
+
+    try {
+      const response = await fetch('/api/lead', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(data)
+      });
+
+      let result = {};
+
+      try {
+        result = await response.json();
+      } catch {
+        throw new Error('Unexpected server response.');
+      }
+
+      if (!response.ok) {
+        throw new Error(
+          result.message || 'Unable to send your enquiry.'
+        );
+      }
+
+      status.textContent =
+        'Thank you. Your enquiry has been received.';
+
+      form.reset();
+
+    } catch (error) {
+      status.textContent =
+        'We could not send your enquiry. Please try again later or email razonbusiness56@gmail.com.';
+
+    } finally {
+      submit.disabled = false;
+    }
+  });
 </script>
-</body></html>
+
+</body>
+</html>
+
