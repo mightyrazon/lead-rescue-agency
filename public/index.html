@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0b1630">
 
   <title>Lead Rescue Automation Agency | Turn More Enquiries Into Opportunities</title>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
   <style>
     :root {
@@ -1026,6 +1027,8 @@
           </label>
         </div>
 
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAHNElMzrswre7H9E" data-theme="light"></div>
+
         <button class="btn primary" type="submit" id="submitLead">
           Send enquiry →
         </button>
@@ -1116,6 +1119,12 @@
       new FormData(form).entries()
     );
 
+    if (!data['cf-turnstile-response']) {
+      status.textContent = 'Please complete the security check before sending.';
+      submit.disabled = false;
+      return;
+    }
+
     data.followUpConsent =
       form.elements.followUpConsent.checked;
 
@@ -1146,10 +1155,12 @@
         'Thank you. Your enquiry has been received.';
 
       form.reset();
+      if (window.turnstile) window.turnstile.reset();
 
     } catch (error) {
       status.textContent =
         'We could not send your enquiry. Please try again later or email razonbusiness56@gmail.com.';
+      if (window.turnstile) window.turnstile.reset();
 
     } finally {
       submit.disabled = false;
@@ -1159,4 +1170,3 @@
 
 </body>
 </html>
-
